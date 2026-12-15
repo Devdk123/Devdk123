@@ -13,27 +13,31 @@
 I build real-world products, not just projects.
 Focused on solving practical problems using clean tech and scalable systems.
 
+<div align="center">
+
 ## 🧰 Tech Arsenal
 
 ### 🧠 Languages
 
-![](https://skillicons.dev/icons?i=js,ts,python,java,c,html,css&theme=dark)
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,c,html,css&theme=dark" alt="Languages" />
 
 ### 🎨 Frontend
 
-![](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark)
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" alt="Frontend" />
 
 ### ⚙️ Backend
 
-![](https://skillicons.dev/icons?i=nodejs,express&theme=dark)
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend" />
 
 ### 🗄️ Databases & Cloud
 
-![](https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,vercel&theme=dark)
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,vercel&theme=dark" alt="Databases & Cloud" />
 
 ### 🛠️ Tools & DevOps
 
-![](https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" alt="Tools & DevOps" />
+
+</div>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="500">
@@ -57,6 +61,16 @@ Focused on solving practical problems using clean tech and scalable systems.
   <img src="https://github-readme-stats.vercel.app/api?username=Devdk123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devdk123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top Languages"/>
 </p>
+
+<div align="center">
+
+### 🧩 LeetCode Stats
+
+| Profile | 🔥 Streak | 📅 Active Days | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🏆 Total Solved |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [**DeveshKumar226022**](https://leetcode.com/u/DeveshKumar226022/) | **68 Days** | **76 Days** | **21** | **52** | **21** | **94** |
+
+</div>
 
 ---
 
